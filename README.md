@@ -52,7 +52,7 @@ Les résultats pré-générés sont déjà disponibles dans `outputs/` pour cons
 
 Sur le jeu de données d'exemple (20 retours utilisateurs sur un produit fictif type "miroir connecté"), le pipeline a identifié 4 thèmes, et a priorisé **"Connectivité Wi-Fi instable"** comme sujet le plus urgent (score RICE le plus élevé, sentiment négatif dominant, touchant particulièrement les power users) plutôt que la demande de fonctionnalité la plus visible ("rappels santé personnalisés").
 
-→ Voir [`outputs/themes_prioritized.json`](outputs/themes_prioritized.json) et [`outputs/PRD_Connectivité_Wi-Fi_instable.md`](outputs/PRD_Connectivité_Wi-Fi_instable.md)
+→ Voir [`outputs/themes_prioritized.json`](outputs/themes_prioritized.json) et [`outputs/PRD_Connectivite_WiFi_instable.md`](outputs/PRD_Connectivité_Wi-Fi_instable.md)
 
 C'est précisément le type d'arbitrage qu'un PM doit savoir faire : préférer corriger une douleur silencieuse mais fréquente plutôt que de céder à la demande de fonctionnalité la plus exprimée.
 
