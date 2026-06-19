@@ -24,13 +24,13 @@ Ce projet a été construit en réponse directe aux missions décrites dans l'of
 data/user_feedback_sample.csv   → 20 retours utilisateurs synthétiques (produit fictif : miroir connecté)
         │
         ▼
-src/cluster_themes.py           → Claude regroupe les retours en thèmes + sentiment
+src/cluster_themes.py           → regroupe les retours en thèmes + sentiment
         │
         ▼
 src/prioritize.py               → Scoring RICE simplifié (Reach × Impact × Confidence / Effort)
         │
         ▼
-src/generate_prd.py             → Claude rédige un brief produit pour le thème prioritaire
+src/generate_prd.py             → rédige un brief produit pour le thème prioritaire
         │
         ▼
 outputs/PRD_*.md                → Brief produit prêt à être partagé (ex. dans Confluence)
