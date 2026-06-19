@@ -1,0 +1,34 @@
+[
+  {
+    "theme": "Connectivité Wi-Fi instable",
+    "summary": "Les utilisateurs rencontrent des déconnexions Wi-Fi fréquentes, surtout après un changement de box ou une coupure de courant.",
+    "feedback_ids": [2, 5, 8, 11, 14, 17, 20],
+    "sentiment": "négatif",
+    "frequency": 7,
+    "power_user_count": 4
+  },
+  {
+    "theme": "Espace d'affichage limité sur l'écran",
+    "summary": "L'écran est jugé trop petit pour afficher plusieurs widgets ou notifications en même temps.",
+    "feedback_ids": [3, 9, 12, 19],
+    "sentiment": "mixte",
+    "frequency": 4,
+    "power_user_count": 1
+  },
+  {
+    "theme": "Demande de rappels santé personnalisés",
+    "summary": "Plusieurs utilisateurs souhaitent des rappels personnalisables (médicaments, rendez-vous) plutôt que juste météo/heure.",
+    "feedback_ids": [4, 10, 13, 15, 18],
+    "sentiment": "positif",
+    "frequency": 5,
+    "power_user_count": 2
+  },
+  {
+    "theme": "Lenteur et bugs de l'application mobile",
+    "summary": "L'application met du temps à charger les widgets et plante parfois lors de la configuration.",
+    "feedback_ids": [1, 6, 7, 16],
+    "sentiment": "négatif",
+    "frequency": 4,
+    "power_user_count": 2
+  }
+]
